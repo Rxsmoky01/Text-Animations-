@@ -1,0 +1,36 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #020617;
+}
+
+.gradient-text {
+  font-size: 4rem;
+  font-weight: bold;
+  font-family: sans-serif;
+
+  background: linear-gradient(
+    90deg,
+    #8b5cf6,
+    #ec4899,
+    #f97316,
+    #8b5cf6
+  );
+  background-size: 300%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+  animation: gradientMove 4s linear infinite;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
